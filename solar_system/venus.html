@@ -1,1 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venus - Solar System Explorer</title>
 
+    <style>
+        body {
+            background-color: #24170e;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #684322;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #ffd18a;
+        }
+
+        nav {
+            background-color: #382517;
+            padding: 15px;
+        }
+
+        nav a {
+            color: #ffdda8;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: #3b2a1d;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #ffd18a;
+        }
+
+        li {
+            margin: 12px;
+            text-align: left;
+        }
+
+        .venus-images {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .venus-images img {
+            width: 100%;
+            max-width: 450px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #d6a66e;
+        }
+
+        button {
+            background-color: #d6a66e;
+            color: #24170e;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #ffdda8;
+        }
+
+        footer {
+            background-color: #382517;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Venus</h1>
+    <p>The Hottest Planet in Our Solar System</p>
+</header>
+
+<nav>
+    <a href="../index.html">Home</a>
+    <a href="sun.html">Sun</a>
+    <a href="moon.html">Moon</a>
+    <a href="mercury.html">Mercury</a>
+    <a href="venus.html">Venus</a>
+    <a href="earth.html">Earth</a>
+    <a href="mars.html">Mars</a>
+    <a href="jupiter.html">Jupiter</a>
+    <a href="saturn.html">Saturn</a>
+    <a href="uranus.html">Uranus</a>
+    <a href="neptune.html">Neptune</a>
+</nav>
+
+<main>
+
+    <section>
+        <h2>About Venus</h2>
+        <p>
+            Venus is the second planet from the Sun and is similar
+            to Earth in size. However, its thick atmosphere traps
+            heat, making it the hottest planet in our Solar System.
+            Venus is covered by thick clouds of sulfuric acid and
+            has an extremely harsh surface environment.
+        </p>
+    </section>
+
+    <section>
+        <h2>Interesting Facts About Venus</h2>
+        <ul>
+            <li>Venus is the second planet from the Sun.</li>
+            <li>It is the hottest planet in our Solar System.</li>
+            <li>Its average surface temperature is about 465°C.</li>
+            <li>Venus has a diameter of approximately 12,104 kilometers.</li>
+            <li>One year on Venus lasts about 225 Earth days.</li>
+            <li>Venus rotates in the opposite direction from most planets.</li>
+            <li>Its atmosphere is mostly carbon dioxide and has thick clouds of sulfuric acid.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Pictures of Venus</h2>
+
+        <div class="venus-images">
+            <img
+                src="../image/venus.png"
+                alt="A view of Venus showing its thick cloudy atmosphere">
+
+            <img
+                src="../image/venus2.png"
+                alt="A radar-based view of the rocky surface of Venus">
+        </div>
+    </section>
+
+    <section>
+        <h2>Venus Temperature Explorer</h2>
+
+        <p id="temperature-info">
+            Venus has an average surface temperature of about 465°C.
+        </p>
+
+        <button onclick="compareTemperature()">
+            Compare Venus and Earth
+        </button>
+    </section>
+
+</main>
+
+<footer>
+    <p>Solar System Explorer - Venus</p>
+</footer>
+
+<script>
+    let showingVenus = true;
+
+    function compareTemperature() {
+        const temperatureInfo =
+            document.getElementById("temperature-info");
+
+        if (showingVenus) {
+            temperatureInfo.textContent =
+                "Earth's average surface temperature is about 15°C, " +
+                "much cooler than Venus!";
+
+            showingVenus = false;
+        } else {
+            temperatureInfo.textContent =
+                "Venus has an average surface temperature of about 465°C.";
+
+            showingVenus = true;
+        }
+    }
+</script>
+
+</body>
+</html>
