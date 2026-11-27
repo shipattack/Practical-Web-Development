@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercury - Solar System Explorer</title>
+
+    <style>
+        body {
+            background-color: #171717;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #393939;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #c9b9a5;
+        }
+
+        nav {
+            background-color: #252525;
+            padding: 15px;
+        }
+
+        nav a {
+            color: #e0c9ad;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: #292929;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #d6bfa5;
+        }
+
+        li {
+            margin: 12px;
+            text-align: left;
+        }
+
+        .mercury-images {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .mercury-images img {
+            width: 100%;
+            max-width: 450px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #a89988;
+        }
+
+        button {
+            background-color: #a89988;
+            color: black;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #d6bfa5;
+        }
+
+        footer {
+            background-color: #252525;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mercury</h1>
+    <p>The Smallest Planet in Our Solar System</p>
+</header>
+
+<nav>
+    <a href="../index.html">Home</a>
+    <a href="sun.html">Sun</a>
+    <a href="moon.html">Moon</a>
+    <a href="mercury.html">Mercury</a>
+    <a href="venus.html">Venus</a>
+    <a href="earth.html">Earth</a>
+    <a href="mars.html">Mars</a>
+    <a href="jupiter.html">Jupiter</a>
+    <a href="saturn.html">Saturn</a>
+    <a href="uranus.html">Uranus</a>
+    <a href="neptune.html">Neptune</a>
+</nav>
+
+<main>
+
+    <section>
+        <h2>About Mercury</h2>
+        <p>
+            Mercury is the smallest planet in our Solar System and
+            the closest planet to the Sun. It has a rocky surface
+            covered with craters, similar to Earth's Moon.
+            Despite being closest to the Sun, it is not the hottest
+            planet. That title belongs to Venus.
+        </p>
+    </section>
+
+    <section>
+        <h2>Interesting Facts About Mercury</h2>
+        <ul>
+            <li>Mercury is the closest planet to the Sun.</li>
+            <li>It is the smallest planet in our Solar System.</li>
+            <li>Its diameter is approximately 4,879 kilometers.</li>
+            <li>One year on Mercury lasts only 88 Earth days.</li>
+            <li>One solar day on Mercury lasts about 176 Earth days.</li>
+            <li>Mercury has no natural moons or rings.</li>
+            <li>Temperatures can reach about 430°C during the day and -180°C at night.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Pictures of Mercury</h2>
+
+        <div class="mercury-images">
+            <img
+                src="https://science.nasa.gov/wp-content/uploads/2023/09/mercury-messenger-globe-1.jpg"
+                alt="Mercury showing its rocky surface and craters">
+
+            <img
+                src="https://science.nasa.gov/wp-content/uploads/2023/09/mercury-messenger-mosaic.jpg"
+                alt="Detailed view of Mercury's crater-covered surface">
+        </div>
+    </section>
+
+    <section>
+        <h2>Did You Know?</h2>
+
+        <p id="mercury-fact">
+            Mercury travels around the Sun faster than any other planet.
+        </p>
+
+        <button onclick="showFact()">Discover Another Fact</button>
+    </section>
+
+</main>
+
+<footer>
+    <p>Solar System Explorer - Mercury</p>
+</footer>
+
+<script>
+    const mercuryFacts = [
+        "Mercury travels around the Sun at approximately 47 kilometers per second.",
+        "Mercury has a large iron core.",
+        "Mercury has water ice inside some permanently shadowed craters near its poles.",
+        "Mercury has almost no atmosphere, only a very thin exosphere.",
+        "A spacecraft called MESSENGER orbited Mercury and studied its surface."
+    ];
+
+    let factIndex = 0;
+
+    function showFact() {
+        document.getElementById("mercury-fact").textContent =
+            mercuryFacts[factIndex];
+
+        factIndex++;
+
+        if (factIndex >= mercuryFacts.length) {
+            factIndex = 0;
+        }
+    }
+</script>
+
+</body>
+</html>
