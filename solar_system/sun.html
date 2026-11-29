@@ -203,18 +203,19 @@
     </section>
 
     <section>
-        <h2>Solar Activity Explorer</h2>
+    <h2>Solar Activity Explorer</h2>
 
-        <p>
-            Click the button to discover interesting facts about
-            the Sun's activity!
+        <p>Choose a type of solar activity to learn more:</p>
+
+        <button onclick="showSolarActivity('flares')">Solar Flares</button>
+
+        <button onclick="showSolarActivity('sunspots')">Sunspots</button>
+
+        <button onclick="showSolarActivity('wind')">Solar Wind</button>
+
+        <p id="solar-activity-result">
+            Select a button to explore solar activity!
         </p>
-
-        <p id="sun-fact">
-            Click the button to explore the Sun.
-        </p>
-
-        <button onclick="showSunFact()">Discover a Solar Fact</button>
     </section>
 
 </main>
@@ -224,21 +225,21 @@
 </footer>
 
 <script>
-    const sunFacts = [
-        "Solar flares are powerful bursts of energy released from the Sun.",
-        "The Sun's outer atmosphere is called the corona.",
-        "Sunspots are cooler, darker areas on the Sun's visible surface.",
-        "The Sun produces energy through nuclear fusion in its core.",
-        "The solar wind is a stream of charged particles flowing outward from the Sun."
-    ];
+    function showSolarActivity(activity) {
+        const result = document.getElementById("solar-activity-result");
 
-    let factIndex = 0;
-
-    function showSunFact() {
-        document.getElementById("sun-fact").textContent =
-            sunFacts[factIndex];
-
-        factIndex = (factIndex + 1) % sunFacts.length;
+        if (activity === "flares") {
+            result.textContent =
+                "Solar flares are powerful bursts of energy released from the Sun's surface.";
+        } 
+        else if (activity === "sunspots") {
+            result.textContent =
+                "Sunspots are darker, cooler areas on the Sun's surface caused by strong magnetic activity.";
+        } 
+        else if (activity === "wind") {
+            result.textContent =
+                "Solar wind is a stream of charged particles that flows outward from the Sun.";
+        }
     }
 </script>
 
