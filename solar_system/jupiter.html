@@ -1,1 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jupiter | Solar System Explorer</title>
 
+    <style>
+        body {
+            background-color: #211a16;
+            color: #f5e6d3;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #e6a96b;
+        }
+
+        h2 {
+            color: #f2c18d;
+        }
+
+        nav {
+            margin: 20px 0;
+        }
+
+        nav a {
+            color: #ffd29b;
+            margin: 8px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .jupiter-images {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .jupiter-images img {
+            width: 100%;
+            max-width: 400px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        button {
+            background-color: #c9874b;
+            color: #211a16;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #e6a96b;
+        }
+
+        #jupiter-fact {
+            font-size: 18px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Jupiter</h1>
+    <p>The largest planet in our Solar System!</p>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="sun.html">Sun</a>
+        <a href="moon.html">Moon</a>
+        <a href="mercury.html">Mercury</a>
+        <a href="venus.html">Venus</a>
+        <a href="earth.html">Earth</a>
+        <a href="mars.html">Mars</a>
+        <a href="jupiter.html">Jupiter</a>
+        <a href="saturn.html">Saturn</a>
+        <a href="uranus.html">Uranus</a>
+        <a href="neptune.html">Neptune</a>
+    </nav>
+
+    <section>
+        <h2>About Jupiter</h2>
+
+        <p>Jupiter is the fifth planet from the Sun and the largest planet in our Solar System.</p>
+
+        <ul style="text-align: left; display: inline-block;">
+            <li>Jupiter is the largest planet in the Solar System.</li>
+            <li>It is the fifth planet from the Sun.</li>
+            <li>Jupiter is a gas giant made mostly of hydrogen and helium.</li>
+            <li>One day on Jupiter lasts about 10 hours.</li>
+            <li>One year on Jupiter lasts about 11.86 Earth years.</li>
+            <li>Jupiter has a giant storm called the Great Red Spot.</li>
+            <li>Jupiter has many moons, including Ganymede, the largest moon in the Solar System.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Pictures of Jupiter</h2>
+
+        <div class="jupiter-images">
+            <img src="../image/jupiter.png"
+                 alt="Jupiter showing its colorful cloud bands">
+
+            <img src="../image/jupiter2.png"
+                 alt="Close-up view of Jupiter's Great Red Spot">
+        </div>
+    </section>
+
+    <section>
+        <h2>Jupiter Fact Explorer</h2>
+
+        <p>Click the button to discover interesting facts about Jupiter!</p>
+
+        <button onclick="showJupiterFact()">Discover a Jupiter Fact</button>
+
+        <p id="jupiter-fact">Your Jupiter fact will appear here.</p>
+    </section>
+
+    <script>
+        const jupiterFacts = [
+            "Jupiter's Great Red Spot is a giant storm that has lasted for centuries.",
+            "Jupiter has the shortest day of all the planets.",
+            "Ganymede, one of Jupiter's moons, is larger than Mercury.",
+            "Jupiter has faint rings made mostly of dust.",
+            "Jupiter's powerful magnetic field is the strongest of any planet in our Solar System."
+        ];
+
+        let factIndex = 0;
+
+        function showJupiterFact() {
+            document.getElementById("jupiter-fact").textContent =
+                jupiterFacts[factIndex];
+
+            factIndex = (factIndex + 1) % jupiterFacts.length;
+        }
+    </script>
+
+</body>
+</html>
