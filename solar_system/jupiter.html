@@ -218,15 +218,20 @@
     </section>
 
     <section>
-        <h2>Jupiter Fact Explorer</h2>
+        <h2>Jupiter Rotation Animation</h2>
 
-        <p>Click the button to discover interesting facts about Jupiter!</p>
+        <div class="jupiter-animation">
+            <img
+                src="../image/jupiter.png"
+                alt="Jupiter with its Great Red Spot"
+                id="jupiter-planet"
+            >
+        </div>
 
-        <p id="jupiter-fact">
-            Click the button to reveal your first Jupiter fact.
-        </p>
+        <button onclick="startJupiter()">Start</button>
+        <button onclick="stopJupiter()">Stop</button>
 
-        <button onclick="showJupiterFact()">Discover a Jupiter Fact</button>
+        <p>Click Start to watch Jupiter spin!</p>
     </section>
 
 </main>
