@@ -1,0 +1,218 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pluto - Solar System Explorer</title>
+
+    <style>
+        body {
+            background-color: #171321;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background-color: #302442;
+            padding: 25px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #d6b8ff;
+        }
+
+        nav {
+            background-color: #241b32;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #e1ccff;
+            text-decoration: none;
+            margin: 8px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: #302442;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #d6b8ff;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 10px 0;
+        }
+
+        .pluto-images {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .pluto-images img {
+            width: 45%;
+            min-width: 250px;
+        }
+
+        button {
+            background-color: #7956a6;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            margin: 8px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #9874c4;
+        }
+
+        footer {
+            background-color: #241b32;
+            color: #d6b8ff;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Pluto</h1>
+    <p>The Distant Dwarf Planet</p>
+</header>
+
+<nav>
+    <a href="../index.html">Home</a>
+    <a href="sun.html">Sun</a>
+    <a href="moon.html">Moon</a>
+    <a href="mercury.html">Mercury</a>
+    <a href="venus.html">Venus</a>
+    <a href="earth.html">Earth</a>
+    <a href="mars.html">Mars</a>
+    <a href="jupiter.html">Jupiter</a>
+    <a href="saturn.html">Saturn</a>
+    <a href="uranus.html">Uranus</a>
+    <a href="neptune.html">Neptune</a>
+    <a href="pluto.html">Pluto</a>
+</nav>
+
+<main>
+
+    <section>
+        <h2>About Pluto</h2>
+
+        <p>
+            Pluto is a dwarf planet located in the distant Kuiper Belt
+            beyond Neptune. It was once considered the ninth planet
+            of our Solar System before being reclassified as a dwarf
+            planet in 2006.
+        </p>
+
+        <div class="pluto-images">
+            <img
+                src="https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/p/l/pluto_natural_color_20150714.png"
+                alt="Natural-color view of Pluto showing its heart-shaped region and cratered surface">
+
+            <img
+                src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/c/crop_p_color2_enhanced_release_detail.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1200&w=1200"
+                alt="Enhanced-color image of Pluto showing its varied surface colors and icy regions">
+        </div>
+    </section>
+
+    <section>
+        <h2>Interesting Facts About Pluto</h2>
+
+        <ul>
+            <li>Pluto was discovered in 1930 by astronomer Clyde Tombaugh.</li>
+
+            <li>Pluto was reclassified as a dwarf planet in 2006.</li>
+
+            <li>Pluto has a diameter of approximately 2,377 kilometers.</li>
+
+            <li>Pluto takes about 248 Earth years to orbit the Sun.</li>
+
+            <li>One day on Pluto lasts approximately 153 Earth hours.</li>
+
+            <li>Pluto has five known moons, including its largest moon, Charon.</li>
+
+            <li>Pluto's atmosphere is made mostly of nitrogen, with methane and carbon monoxide.</li>
+
+            <li>Pluto is located in a region of space called the Kuiper Belt.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Explore Pluto's Day and Year</h2>
+
+        <p>
+            Pluto has an unusually long day and an even longer year.
+            Choose an option to learn more!
+        </p>
+
+        <button onclick="showPlutoInfo('day')">
+            Pluto's Day
+        </button>
+
+        <button onclick="showPlutoInfo('year')">
+            Pluto's Year
+        </button>
+
+        <p id="pluto-result">
+            Select a button to explore Pluto's rotation and orbit!
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Solar System Explorer - Pluto</p>
+    <p>Images courtesy of NASA / New Horizons</p>
+</footer>
+
+<script>
+    function showPlutoInfo(topic) {
+        const result = document.getElementById("pluto-result");
+
+        if (topic === "day") {
+            result.textContent =
+                "One day on Pluto lasts approximately 153 Earth hours, " +
+                "which is about 6.4 Earth days!";
+        }
+        else if (topic === "year") {
+            result.textContent =
+                "Pluto takes approximately 248 Earth years to complete " +
+                "one orbit around the Sun!";
+        }
+    }
+</script>
+
+</body>
+</html>
+```
