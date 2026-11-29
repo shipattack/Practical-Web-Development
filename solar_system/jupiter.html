@@ -106,8 +106,8 @@
 
         .spinning {
             animation: spinJupiter 10s linear infinite;
+            animation-play-state: running;
         }
-
         @keyframes spinJupiter {
             from {
                 transform: rotate(0deg);
@@ -241,15 +241,18 @@
 </footer>
 
 <script>
+    
     const jupiter = document.getElementById("jupiter-planet");
 
     function startJupiter() {
+        jupiter.style.animationPlayState = "running";
         jupiter.classList.add("spinning");
     }
 
     function stopJupiter() {
-        jupiter.classList.remove("spinning");
+        jupiter.style.animationPlayState = "paused";
     }
+
 </script>
 
 </body>
