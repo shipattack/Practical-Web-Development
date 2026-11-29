@@ -241,21 +241,14 @@
 </footer>
 
 <script>
-    const jupiterFacts = [
-        "Jupiter's Great Red Spot is a giant storm that has lasted for centuries.",
-        "Jupiter has the shortest day of all the planets.",
-        "Ganymede, one of Jupiter's moons, is larger than Mercury.",
-        "Jupiter has faint rings made mostly of dust.",
-        "Jupiter has the strongest planetary magnetic field in our Solar System."
-    ];
+    const jupiter = document.getElementById("jupiter-planet");
 
-    let factIndex = 0;
+    function startJupiter() {
+        jupiter.classList.add("spinning");
+    }
 
-    function showJupiterFact() {
-        document.getElementById("jupiter-fact").textContent =
-            jupiterFacts[factIndex];
-
-        factIndex = (factIndex + 1) % jupiterFacts.length;
+    function stopJupiter() {
+        jupiter.classList.remove("spinning");
     }
 </script>
 
