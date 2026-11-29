@@ -162,15 +162,26 @@
     </section>
 
     <section>
-        <h2>Mars Rover Explorer</h2>
+        <h2>What Would You Weigh on Mars?</h2>
 
-        <p id="rover-info">
-            NASA has sent robotic rovers to explore the surface of Mars.
+        <p>
+            Mars has only about 38% of Earth's gravity.
+            Enter your Earth weight to find out how much you
+            would weigh on Mars!
         </p>
 
-        <button onclick="showRover()">
-            Explore a Mars Rover
-        </button>
+        <label for="earth-weight">Your weight on Earth (lbs):</label>
+        <input
+            type="number"
+            id="earth-weight"
+            placeholder="Enter your weight"
+            min="0"
+            step="any"
+        >
+
+        <button onclick="calculateMarsWeight()">Calculate</button>
+
+        <p id="mars-weight-result"></p>
     </section>
 
 </main>
@@ -180,25 +191,20 @@
 </footer>
 
 <script>
-    const roverFacts = [
-        "Sojourner was NASA's first successful Mars rover. It landed in 1997.",
-        "Spirit explored Mars and operated far beyond its planned mission.",
-        "Opportunity explored Mars for almost 15 years.",
-        "Curiosity landed on Mars in 2012 to study whether the planet once had conditions suitable for microbial life.",
-        "Perseverance landed on Mars in 2021 and is collecting rock samples for possible future return to Earth."
-    ];
+    function calculateMarsWeight() {
+        const earthWeight = Number(document.getElementById("earth-weight").value);
+        const result = document.getElementById("mars-weight-result");
 
-    let roverIndex = 0;
-
-    function showRover() {
-        document.getElementById("rover-info").textContent =
-            roverFacts[roverIndex];
-
-        roverIndex++;
-
-        if (roverIndex >= roverFacts.length) {
-            roverIndex = 0;
+        if (earthWeight <= 0 || !Number.isFinite(earthWeight)) {
+            result.textContent = "Please enter a valid weight greater than 0.";
+            return;
         }
+
+        const marsWeight = earthWeight * 0.38;
+
+        result.textContent =
+            "Your weight on Mars would be approximately " +
+            marsWeight.toFixed(1) + " lbs!";
     }
 </script>
 
