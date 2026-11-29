@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neptune - Solar System Explorer</title>
+
+    <style>
+        body {
+            background-color: #101629;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #203c70;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #9dbdff;
+        }
+
+        nav {
+            background-color: #172b50;
+            padding: 15px;
+        }
+
+        nav a {
+            color: #9dbdff;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: #1b2945;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #9dbdff;
+        }
+
+        li {
+            margin: 12px;
+            text-align: left;
+        }
+
+        .neptune-images {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .neptune-images img {
+            width: 100%;
+            max-width: 450px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #779be0;
+        }
+
+        button {
+            background-color: #779be0;
+            color: black;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #9dbdff;
+        }
+
+        #neptune-fact {
+            font-size: 18px;
+            margin-top: 20px;
+        }
+
+        footer {
+            background-color: #172b50;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Neptune</h1>
+    <p>The Distant Blue Ice Giant</p>
+</header>
+
+<nav>
+    <a href="../index.html">Home</a>
+    <a href="sun.html">Sun</a>
+    <a href="moon.html">Moon</a>
+    <a href="mercury.html">Mercury</a>
+    <a href="venus.html">Venus</a>
+    <a href="earth.html">Earth</a>
+    <a href="mars.html">Mars</a>
+    <a href="jupiter.html">Jupiter</a>
+    <a href="saturn.html">Saturn</a>
+    <a href="uranus.html">Uranus</a>
+    <a href="neptune.html">Neptune</a>
+</nav>
+
+<main>
+
+    <section>
+        <h2>About Neptune</h2>
+
+        <p>
+            Neptune is the eighth and most distant planet from the Sun.
+            It is an ice giant known for its deep-blue appearance,
+            powerful winds, and extremely cold atmosphere. Neptune
+            is so far away that it takes many years to complete
+            one orbit around the Sun.
+        </p>
+    </section>
+
+    <section>
+        <h2>Interesting Facts About Neptune</h2>
+
+        <ul>
+            <li>
+                <strong>Position:</strong>
+                Neptune is the eighth and farthest planet from the Sun.
+            </li>
+
+            <li>
+                <strong>Size:</strong>
+                Neptune is the fourth-largest planet by diameter.
+            </li>
+
+            <li>
+                <strong>Composition:</strong>
+                Neptune is an ice giant with an interior containing
+                water, ammonia, and methane.
+            </li>
+
+            <li>
+                <strong>Rotation:</strong>
+                One day on Neptune lasts approximately 16 hours.
+            </li>
+
+            <li>
+                <strong>Orbit:</strong>
+                One year on Neptune lasts about 165 Earth years.
+            </li>
+
+            <li>
+                <strong>Color:</strong>
+                Methane in Neptune's atmosphere absorbs much of the
+                red light, contributing to its blue appearance.
+            </li>
+
+            <li>
+                <strong>Weather:</strong>
+                Neptune has some of the fastest winds in the Solar System.
+            </li>
+
+            <li>
+                <strong>Largest Moon:</strong>
+                Triton is Neptune's largest moon and orbits the planet
+                in the opposite direction of its rotation.
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Pictures of Neptune</h2>
+
+        <div class="neptune-images">
+            <img src="../image/neptune.png"
+                 alt="Neptune showing its deep blue appearance and atmospheric features">
+
+            <img src="../image/neptune2.png"
+                 alt="Close-up view of Neptune's blue atmosphere">
+        </div>
+    </section>
+
+    <section>
+        <h2>Neptune Explorer</h2>
+
+        <p>
+            Click the button to discover fascinating facts about
+            Neptune's atmosphere and moons!
+        </p>
+
+        <p id="neptune-fact">
+            Click the button to explore Neptune.
+        </p>
+
+        <button onclick="showNeptuneFact()">Discover a Neptune Fact</button>
+    </section>
+
+</main>
+
+<footer>
+    <p>Solar System Explorer - Neptune</p>
+</footer>
+
+<script>
+    const neptuneFacts = [
+        "Neptune has some of the fastest winds in the Solar System.",
+        "Neptune takes about 165 Earth years to orbit the Sun once.",
+        "Triton is Neptune's largest moon and has a retrograde orbit.",
+        "Neptune was discovered in 1846.",
+        "Neptune has a faint ring system made of dust and icy material."
+    ];
+
+    let factIndex = 0;
+
+    function showNeptuneFact() {
+        document.getElementById("neptune-fact").textContent =
+            neptuneFacts[factIndex];
+
+        factIndex = (factIndex + 1) % neptuneFacts.length;
+    }
+</script>
+
+</body>
+</html>
