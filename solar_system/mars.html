@@ -1,1 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars - Solar System Explorer</title>
 
+    <style>
+        body {
+            background-color: #24100b;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #84351f;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #ffad82;
+        }
+
+        nav {
+            background-color: #492015;
+            padding: 15px;
+        }
+
+        nav a {
+            color: #ffc09e;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: #49271d;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #ffad82;
+        }
+
+        li {
+            margin: 12px;
+            text-align: left;
+        }
+
+        .mars-images {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .mars-images img {
+            width: 100%;
+            max-width: 450px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #d47a57;
+        }
+
+        button {
+            background-color: #d47a57;
+            color: #24100b;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #ffad82;
+        }
+
+        footer {
+            background-color: #492015;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mars</h1>
+    <p>The Red Planet</p>
+</header>
+
+<nav>
+    <a href="../index.html">Home</a>
+    <a href="sun.html">Sun</a>
+    <a href="moon.html">Moon</a>
+    <a href="mercury.html">Mercury</a>
+    <a href="venus.html">Venus</a>
+    <a href="earth.html">Earth</a>
+    <a href="mars.html">Mars</a>
+    <a href="jupiter.html">Jupiter</a>
+    <a href="saturn.html">Saturn</a>
+    <a href="uranus.html">Uranus</a>
+    <a href="neptune.html">Neptune</a>
+</nav>
+
+<main>
+
+    <section>
+        <h2>About Mars</h2>
+        <p>
+            Mars is the fourth planet from the Sun and is often
+            called the Red Planet because of its reddish appearance.
+            Its surface contains iron-rich minerals that have
+            oxidized, or rusted. Mars has mountains, valleys,
+            volcanoes, and polar ice caps. Scientists study Mars
+            to learn whether it may have supported life in the past.
+        </p>
+    </section>
+
+    <section>
+        <h2>Interesting Facts About Mars</h2>
+        <ul>
+            <li>Mars is the fourth planet from the Sun.</li>
+            <li>Mars is known as the Red Planet.</li>
+            <li>Its diameter is approximately 6,779 kilometers.</li>
+            <li>One year on Mars lasts about 687 Earth days.</li>
+            <li>Mars has two small moons named Phobos and Deimos.</li>
+            <li>Olympus Mons on Mars is the largest known volcano in the Solar System.</li>
+            <li>Mars has a thin atmosphere made mostly of carbon dioxide.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Pictures of Mars</h2>
+
+        <div class="mars-images">
+            <img
+                src="../image/mars.png"
+                alt="Mars showing its reddish surface and rocky landscape">
+
+            <img
+                src="../image/mars2.png"
+                alt="A view of the Martian landscape with rocks and mountains">
+        </div>
+    </section>
+
+    <section>
+        <h2>Mars Rover Explorer</h2>
+
+        <p id="rover-info">
+            NASA has sent robotic rovers to explore the surface of Mars.
+        </p>
+
+        <button onclick="showRover()">
+            Explore a Mars Rover
+        </button>
+    </section>
+
+</main>
+
+<footer>
+    <p>Solar System Explorer - Mars</p>
+</footer>
+
+<script>
+    const roverFacts = [
+        "Sojourner was NASA's first successful Mars rover. It landed in 1997.",
+        "Spirit explored Mars and operated far beyond its planned mission.",
+        "Opportunity explored Mars for almost 15 years.",
+        "Curiosity landed on Mars in 2012 to study whether the planet once had conditions suitable for microbial life.",
+        "Perseverance landed on Mars in 2021 and is collecting rock samples for possible future return to Earth."
+    ];
+
+    let roverIndex = 0;
+
+    function showRover() {
+        document.getElementById("rover-info").textContent =
+            roverFacts[roverIndex];
+
+        roverIndex++;
+
+        if (roverIndex >= roverFacts.length) {
+            roverIndex = 0;
+        }
+    }
+</script>
+
+</body>
+</html>
