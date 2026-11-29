@@ -3,113 +3,184 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jupiter | Solar System Explorer</title>
+    <title>Jupiter - Solar System Explorer</title>
 
     <style>
         body {
             background-color: #211a16;
-            color: #f5e6d3;
+            color: white;
             font-family: Arial, sans-serif;
             margin: 0;
-            padding: 20px;
             text-align: center;
         }
 
-        h1 {
-            color: #e6a96b;
+        header {
+            background-color: #493528;
+            padding: 30px;
         }
 
-        h2 {
-            color: #f2c18d;
+        h1 {
+            color: #f0c28b;
         }
 
         nav {
-            margin: 20px 0;
+            background-color: #35271f;
+            padding: 15px;
         }
 
         nav a {
-            color: #ffd29b;
-            margin: 8px;
+            color: #f0c28b;
             text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
         }
 
         nav a:hover {
-            text-decoration: underline;
+            color: white;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
         }
 
         section {
-            max-width: 900px;
-            margin: 30px auto;
+            background-color: #382a21;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #f0c28b;
+        }
+
+        li {
+            margin: 12px;
+            text-align: left;
         }
 
         .jupiter-images {
             display: flex;
-            justify-content: center;
             flex-wrap: wrap;
+            justify-content: center;
             gap: 20px;
         }
 
         .jupiter-images img {
             width: 100%;
-            max-width: 400px;
+            max-width: 450px;
             height: 280px;
             object-fit: cover;
             border-radius: 12px;
+            border: 2px solid #c99565;
         }
 
         button {
-            background-color: #c9874b;
-            color: #211a16;
-            border: none;
+            background-color: #c99565;
+            color: black;
             padding: 12px 20px;
+            border: none;
             border-radius: 8px;
             cursor: pointer;
             font-size: 16px;
         }
 
         button:hover {
-            background-color: #e6a96b;
+            background-color: #f0c28b;
         }
 
         #jupiter-fact {
             font-size: 18px;
             margin-top: 20px;
         }
+
+        footer {
+            background-color: #35271f;
+            padding: 20px;
+            margin-top: 30px;
+        }
     </style>
 </head>
 
 <body>
 
+<header>
     <h1>Jupiter</h1>
-    <p>The largest planet in our Solar System!</p>
+    <p>The Largest Planet in Our Solar System</p>
+</header>
 
-    <nav>
-        <a href="../index.html">Home</a>
-        <a href="sun.html">Sun</a>
-        <a href="moon.html">Moon</a>
-        <a href="mercury.html">Mercury</a>
-        <a href="venus.html">Venus</a>
-        <a href="earth.html">Earth</a>
-        <a href="mars.html">Mars</a>
-        <a href="jupiter.html">Jupiter</a>
-        <a href="saturn.html">Saturn</a>
-        <a href="uranus.html">Uranus</a>
-        <a href="neptune.html">Neptune</a>
-    </nav>
+<nav>
+    <a href="../index.html">Home</a>
+    <a href="sun.html">Sun</a>
+    <a href="moon.html">Moon</a>
+    <a href="mercury.html">Mercury</a>
+    <a href="venus.html">Venus</a>
+    <a href="earth.html">Earth</a>
+    <a href="mars.html">Mars</a>
+    <a href="jupiter.html">Jupiter</a>
+    <a href="saturn.html">Saturn</a>
+    <a href="uranus.html">Uranus</a>
+    <a href="neptune.html">Neptune</a>
+</nav>
+
+<main>
 
     <section>
         <h2>About Jupiter</h2>
 
-        <p>Jupiter is the fifth planet from the Sun and the largest planet in our Solar System.</p>
+        <p>
+            Jupiter is the fifth planet from the Sun and the largest planet
+            in our Solar System. It is a gas giant known for its enormous
+            storms, colorful cloud bands, and many moons.
+        </p>
+    </section>
 
-        <ul style="text-align: left; display: inline-block;">
-            <li>Jupiter is the largest planet in the Solar System.</li>
-            <li>It is the fifth planet from the Sun.</li>
-            <li>Jupiter is a gas giant made mostly of hydrogen and helium.</li>
-            <li>One day on Jupiter lasts about 10 hours.</li>
-            <li>One year on Jupiter lasts about 11.86 Earth years.</li>
-            <li>Jupiter has a giant storm called the Great Red Spot.</li>
-            <li>Jupiter has many moons, including Ganymede, the largest moon in the Solar System.</li>
+    <section>
+        <h2>Interesting Facts About Jupiter</h2>
+
+        <ul>
+            <li>
+                <strong>Size:</strong>
+                Jupiter is the largest planet in our Solar System.
+            </li>
+
+            <li>
+                <strong>Position:</strong>
+                It is the fifth planet from the Sun.
+            </li>
+
+            <li>
+                <strong>Composition:</strong>
+                Jupiter is a gas giant made mostly of hydrogen and helium.
+            </li>
+
+            <li>
+                <strong>Rotation:</strong>
+                One day on Jupiter lasts about 10 hours.
+            </li>
+
+            <li>
+                <strong>Orbit:</strong>
+                One year on Jupiter lasts about 11.86 Earth years.
+            </li>
+
+            <li>
+                <strong>Great Red Spot:</strong>
+                Jupiter has a gigantic storm that has been observed for centuries.
+            </li>
+
+            <li>
+                <strong>Moons:</strong>
+                Jupiter has many moons, including Ganymede, the largest moon
+                in the Solar System.
+            </li>
+
+            <li>
+                <strong>Rings:</strong>
+                Jupiter has a faint ring system made mostly of dust.
+            </li>
         </ul>
     </section>
 
@@ -130,29 +201,37 @@
 
         <p>Click the button to discover interesting facts about Jupiter!</p>
 
-        <button onclick="showJupiterFact()">Discover a Jupiter Fact</button>
+        <p id="jupiter-fact">
+            Click the button to reveal your first Jupiter fact.
+        </p>
 
-        <p id="jupiter-fact">Your Jupiter fact will appear here.</p>
+        <button onclick="showJupiterFact()">Discover a Jupiter Fact</button>
     </section>
 
-    <script>
-        const jupiterFacts = [
-            "Jupiter's Great Red Spot is a giant storm that has lasted for centuries.",
-            "Jupiter has the shortest day of all the planets.",
-            "Ganymede, one of Jupiter's moons, is larger than Mercury.",
-            "Jupiter has faint rings made mostly of dust.",
-            "Jupiter's powerful magnetic field is the strongest of any planet in our Solar System."
-        ];
+</main>
 
-        let factIndex = 0;
+<footer>
+    <p>Solar System Explorer - Jupiter</p>
+</footer>
 
-        function showJupiterFact() {
-            document.getElementById("jupiter-fact").textContent =
-                jupiterFacts[factIndex];
+<script>
+    const jupiterFacts = [
+        "Jupiter's Great Red Spot is a giant storm that has lasted for centuries.",
+        "Jupiter has the shortest day of all the planets.",
+        "Ganymede, one of Jupiter's moons, is larger than Mercury.",
+        "Jupiter has faint rings made mostly of dust.",
+        "Jupiter has the strongest planetary magnetic field in our Solar System."
+    ];
 
-            factIndex = (factIndex + 1) % jupiterFacts.length;
-        }
-    </script>
+    let factIndex = 0;
+
+    function showJupiterFact() {
+        document.getElementById("jupiter-fact").textContent =
+            jupiterFacts[factIndex];
+
+        factIndex = (factIndex + 1) % jupiterFacts.length;
+    }
+</script>
 
 </body>
 </html>
