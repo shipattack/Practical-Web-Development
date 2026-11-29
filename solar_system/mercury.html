@@ -161,13 +161,19 @@
     </section>
 
     <section>
-        <h2>Did You Know?</h2>
+        <h2>Mercury Day and Night Temperatures</h2>
 
-        <p id="mercury-fact">
-            Mercury travels around the Sun faster than any other planet.
+        <p>
+            Mercury experiences extreme temperature differences
+            between daytime and nighttime.
         </p>
 
-        <button onclick="showFact()">Discover Another Fact</button>
+        <button onclick="showMercuryDay()">Daytime</button>
+        <button onclick="showMercuryNight()">Nighttime</button>
+
+        <p id="mercury-temperature">
+            Click a button to discover Mercury's temperatures!
+        </p>
     </section>
 
 </main>
@@ -177,25 +183,14 @@
 </footer>
 
 <script>
-    const mercuryFacts = [
-        "Mercury travels around the Sun at approximately 47 kilometers per second.",
-        "Mercury has a large iron core.",
-        "Mercury has water ice inside some permanently shadowed craters near its poles.",
-        "Mercury has almost no atmosphere, only a very thin exosphere.",
-        "A spacecraft called MESSENGER orbited Mercury and studied its surface."
-    ];
+    function showMercuryDay() {
+        document.getElementById("mercury-temperature").textContent =
+            "During the day, Mercury can reach approximately 430°C (800°F)!";
+    }
 
-    let factIndex = 0;
-
-    function showFact() {
-        document.getElementById("mercury-fact").textContent =
-            mercuryFacts[factIndex];
-
-        factIndex++;
-
-        if (factIndex >= mercuryFacts.length) {
-            factIndex = 0;
-        }
+    function showMercuryNight() {
+        document.getElementById("mercury-temperature").textContent =
+            "At night, Mercury can drop to approximately -180°C (-290°F)!";
     }
 </script>
 
