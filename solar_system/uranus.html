@@ -199,17 +199,25 @@
     </section>
 
     <section>
-        <h2>Uranus Explorer</h2>
+        <h2>Explore More About Uranus</h2>
 
         <p>
-            Click the button to discover unusual facts about Uranus!
+            Uranus is an unusual ice giant known for its blue-green color
+            and extreme sideways rotation.
         </p>
 
-        <p id="uranus-fact">
-            Click the button to explore Uranus.
-        </p>
+        <div id="more-uranus" style="display: none;">
+            <p>
+                Uranus rotates on its side, with an axial tilt of about
+                98 degrees. This causes extreme seasons that last many
+                years. Its atmosphere contains methane, which gives the
+                planet its blue-green appearance.
+            </p>
+        </div>
 
-        <button onclick="showUranusFact()">Discover a Uranus Fact</button>
+        <button id="read-more-button" onclick="toggleUranusInfo()">
+            Read More
+        </button>
     </section>
 
 </main>
@@ -219,21 +227,17 @@
 </footer>
 
 <script>
-    const uranusFacts = [
-        "Uranus rotates almost completely on its side compared with most planets.",
-        "Uranus takes about 84 Earth years to complete one orbit around the Sun.",
-        "Methane in Uranus's atmosphere helps give the planet its blue-green color.",
-        "Uranus has 13 known rings.",
-        "Uranus has 28 known moons."
-    ];
+    function toggleUranusInfo() {
+        const moreInfo = document.getElementById("more-uranus");
+        const button = document.getElementById("read-more-button");
 
-    let factIndex = 0;
-
-    function showUranusFact() {
-        document.getElementById("uranus-fact").textContent =
-            uranusFacts[factIndex];
-
-        factIndex = (factIndex + 1) % uranusFacts.length;
+        if (moreInfo.style.display === "none") {
+            moreInfo.style.display = "block";
+            button.textContent = "Read Less";
+        } else {
+            moreInfo.style.display = "none";
+            button.textContent = "Read More";
+        }
     }
 </script>
 
