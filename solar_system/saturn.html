@@ -95,6 +95,38 @@
             font-size: 18px;
             margin-top: 20px;
         }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background-color: #554b35;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 500px;
+            width: 85%;
+            border: 2px solid #e8d3a5;
+        }
+
+        .modal-content h2 {
+            color: #e8d3a5;
+        }
+
+        .close-button {
+            margin-top: 15px;
+        }
+
 
         footer {
             background-color: #393426;
@@ -199,18 +231,25 @@
     </section>
 
     <section>
-        <h2>Saturn Ring Explorer</h2>
+        <h2>Discover Saturn Facts</h2>
 
-        <p>
-            Click the button to discover interesting facts about
-            Saturn's rings!
-        </p>
+        <p>Click the button below to discover interesting facts about Saturn.</p>
 
-        <p id="saturn-fact">
-            Click the button to explore Saturn's rings.
-        </p>
+        <button onclick="openSaturnModal()">Discover Saturn Facts</button>
 
-        <button onclick="showSaturnFact()">Explore Saturn's Rings</button>
+        <div id="saturn-modal" class="modal">
+            <div class="modal-content">
+                <h2>Fun Facts About Saturn</h2>
+
+                <p>Saturn is the second-largest planet in our Solar System.</p>
+                <p>Its rings are made mostly of ice, rock, and dust.</p>
+                <p>Saturn has a day that lasts about 10.7 hours.</p>
+                <p>One year on Saturn lasts about 29.4 Earth years.</p>
+                <p>Titan is Saturn's largest moon.</p>
+
+                <button class="close-button" onclick="closeSaturnModal()">Close</button>
+            </div>
+        </div>
     </section>
 
 </main>
@@ -220,21 +259,14 @@
 </footer>
 
 <script>
-    const saturnFacts = [
-        "Saturn's rings are made mostly of ice particles, rocky material, and dust.",
-        "Saturn has seven main ring groups, named with letters.",
-        "The rings extend very far from the planet but are surprisingly thin.",
-        "Some of Saturn's ring particles are as small as grains of dust, while others are much larger.",
-        "Saturn's rings are thought to have formed from the remains of icy moons or other objects."
-    ];
+    const saturnModal = document.getElementById("saturn-modal");
 
-    let factIndex = 0;
+    function openSaturnModal() {
+        saturnModal.style.display = "flex";
+    }
 
-    function showSaturnFact() {
-        document.getElementById("saturn-fact").textContent =
-            saturnFacts[factIndex];
-
-        factIndex = (factIndex + 1) % saturnFacts.length;
+    function closeSaturnModal() {
+        saturnModal.style.display = "none";
     }
 </script>
 
