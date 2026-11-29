@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -181,4 +180,63 @@
             </li>
 
             <li>
-               
+                <strong>Density:</strong>
+                Saturn has an average density lower than that of water.
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Pictures of Saturn</h2>
+
+        <div class="saturn-images">
+            <img src="../image/saturn.png"
+                 alt="Saturn showing its planet and magnificent ring system">
+
+            <img src="../image/saturn2.png"
+                 alt="Close-up view of Saturn's colorful rings and icy particles">
+        </div>
+    </section>
+
+    <section>
+        <h2>Saturn Ring Explorer</h2>
+
+        <p>
+            Click the button to discover interesting facts about
+            Saturn's rings!
+        </p>
+
+        <p id="saturn-fact">
+            Click the button to explore Saturn's rings.
+        </p>
+
+        <button onclick="showSaturnFact()">Explore Saturn's Rings</button>
+    </section>
+
+</main>
+
+<footer>
+    <p>Solar System Explorer - Saturn</p>
+</footer>
+
+<script>
+    const saturnFacts = [
+        "Saturn's rings are made mostly of ice particles, rocky material, and dust.",
+        "Saturn has seven main ring groups, named with letters.",
+        "The rings extend very far from the planet but are surprisingly thin.",
+        "Some of Saturn's ring particles are as small as grains of dust, while others are much larger.",
+        "Saturn's rings are thought to have formed from the remains of icy moons or other objects."
+    ];
+
+    let factIndex = 0;
+
+    function showSaturnFact() {
+        document.getElementById("saturn-fact").textContent =
+            saturnFacts[factIndex];
+
+        factIndex = (factIndex + 1) % saturnFacts.length;
+    }
+</script>
+
+</body>
+</html>
