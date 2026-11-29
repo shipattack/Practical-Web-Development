@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uranus - Solar System Explorer</title>
+
+    <style>
+        body {
+            background-color: #101c24;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #285365;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #a8e5ed;
+        }
+
+        nav {
+            background-color: #1c3d4a;
+            padding: 15px;
+        }
+
+        nav a {
+            color: #a8e5ed;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: #1c303b;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #a8e5ed;
+        }
+
+        li {
+            margin: 12px;
+            text-align: left;
+        }
+
+        .uranus-images {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .uranus-images img {
+            width: 100%;
+            max-width: 450px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #75c6d4;
+        }
+
+        button {
+            background-color: #75c6d4;
+            color: black;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #a8e5ed;
+        }
+
+        #uranus-fact {
+            font-size: 18px;
+            margin-top: 20px;
+        }
+
+        footer {
+            background-color: #1c3d4a;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Uranus</h1>
+    <p>The Ice Giant That Spins on Its Side</p>
+</header>
+
+<nav>
+    <a href="../index.html">Home</a>
+    <a href="sun.html">Sun</a>
+    <a href="moon.html">Moon</a>
+    <a href="mercury.html">Mercury</a>
+    <a href="venus.html">Venus</a>
+    <a href="earth.html">Earth</a>
+    <a href="mars.html">Mars</a>
+    <a href="jupiter.html">Jupiter</a>
+    <a href="saturn.html">Saturn</a>
+    <a href="uranus.html">Uranus</a>
+    <a href="neptune.html">Neptune</a>
+</nav>
+
+<main>
+
+    <section>
+        <h2>About Uranus</h2>
+
+        <p>
+            Uranus is the seventh planet from the Sun and the third-largest
+            planet in our Solar System by diameter. It is an ice giant
+            with a blue-green appearance caused by methane in its atmosphere.
+            Uranus is especially unusual because it rotates almost on its side.
+        </p>
+    </section>
+
+    <section>
+        <h2>Interesting Facts About Uranus</h2>
+
+        <ul>
+            <li>
+                <strong>Position:</strong>
+                Uranus is the seventh planet from the Sun.
+            </li>
+
+            <li>
+                <strong>Size:</strong>
+                Uranus is the third-largest planet by diameter.
+            </li>
+
+            <li>
+                <strong>Composition:</strong>
+                Uranus is an ice giant containing water, ammonia, and methane
+                in its interior.
+            </li>
+
+            <li>
+                <strong>Rotation:</strong>
+                One day on Uranus lasts about 17 hours.
+            </li>
+
+            <li>
+                <strong>Orbit:</strong>
+                One year on Uranus lasts about 84 Earth years.
+            </li>
+
+            <li>
+                <strong>Unique Tilt:</strong>
+                Uranus rotates on its side, with an axial tilt of about
+                98 degrees.
+            </li>
+
+            <li>
+                <strong>Temperature:</strong>
+                Uranus has extremely cold atmospheric temperatures.
+            </li>
+
+            <li>
+                <strong>Rings:</strong>
+                Uranus has 13 known rings surrounding the planet.
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Pictures of Uranus</h2>
+
+        <div class="uranus-images">
+            <img src="../image/uranus.png"
+                 alt="Uranus showing its pale blue-green appearance">
+
+            <img src="../image/uranus2.png"
+                 alt="Uranus surrounded by its dark rings and icy particles">
+        </div>
+    </section>
+
+    <section>
+        <h2>Uranus Explorer</h2>
+
+        <p>
+            Click the button to discover unusual facts about Uranus!
+        </p>
+
+        <p id="uranus-fact">
+            Click the button to explore Uranus.
+        </p>
+
+        <button onclick="showUranusFact()">Discover a Uranus Fact</button>
+    </section>
+
+</main>
+
+<footer>
+    <p>Solar System Explorer - Uranus</p>
+</footer>
+
+<script>
+    const uranusFacts = [
+        "Uranus rotates almost completely on its side compared with most planets.",
+        "Uranus takes about 84 Earth years to complete one orbit around the Sun.",
+        "Methane in Uranus's atmosphere helps give the planet its blue-green color.",
+        "Uranus has 13 known rings.",
+        "Uranus has 28 known moons."
+    ];
+
+    let factIndex = 0;
+
+    function showUranusFact() {
+        document.getElementById("uranus-fact").textContent =
+            uranusFacts[factIndex];
+
+        factIndex = (factIndex + 1) % uranusFacts.length;
+    }
+</script>
+
+</body>
+</html>
