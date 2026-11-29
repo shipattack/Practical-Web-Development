@@ -161,15 +161,64 @@
     </section>
 
     <section>
-        <h2>Earth Facts Explorer</h2>
+        <h2>Solar System Quiz</h2>
+        <p>Test your knowledge of our Solar System!</p>
 
-        <p id="earth-fact">
-            Earth has one natural satellite, the Moon.
-        </p>
+        <form id="solar-system-quiz">
 
-        <button onclick="showEarthFact()">
-            Explore Another Earth Fact
-        </button>
+            <h3>1. Which planet is known as the Red Planet?</h3>
+            <label>
+                <input type="radio" name="q1" value="Earth">
+                Earth
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="q1" value="Mars">
+                Mars
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="q1" value="Venus">
+                Venus
+            </label>
+
+            <h3>2. Which is the largest planet?</h3>
+            <label>
+                <input type="radio" name="q2" value="Saturn">
+                Saturn
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="q2" value="Jupiter">
+                Jupiter
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="q2" value="Neptune">
+                Neptune
+            </label>
+
+            <h3>3. Which planet do we live on?</h3>
+            <label>
+                <input type="radio" name="q3" value="Earth">
+                Earth
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="q3" value="Mercury">
+                Mercury
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="q3" value="Mars">
+                Mars
+            </label>
+
+            <br><br>
+            <button type="button" onclick="checkQuiz()">Submit Answers</button>
+        </form>
+
+        <p id="quiz-result"></p>
     </section>
 
 </main>
@@ -179,25 +228,27 @@
 </footer>
 
 <script>
-    const earthFacts = [
-        "Earth's magnetic field helps protect the planet from charged particles from the Sun.",
-        "The Pacific Ocean is the largest ocean on Earth.",
-        "Earth's atmosphere helps regulate its temperature.",
-        "Earth rotates once approximately every 24 hours.",
-        "Mount Everest is the highest mountain above sea level."
-    ];
+    function checkQuiz() {
+        let score = 0;
 
-    let factIndex = 0;
+        const answers = {
+            q1: "Mars",
+            q2: "Jupiter",
+            q3: "Earth"
+        };
 
-    function showEarthFact() {
-        document.getElementById("earth-fact").textContent =
-            earthFacts[factIndex];
+        for (let question in answers) {
+            const selected = document.querySelector(
+                'input[name="' + question + '"]:checked'
+            );
 
-        factIndex++;
-
-        if (factIndex >= earthFacts.length) {
-            factIndex = 0;
+            if (selected && selected.value === answers[question]) {
+                score++;
+            }
         }
+
+        document.getElementById("quiz-result").textContent =
+            "You got " + score + " out of 3 questions correct!";
     }
 </script>
 
